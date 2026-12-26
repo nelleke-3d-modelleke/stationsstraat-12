@@ -1,0 +1,196 @@
+{
+ "ontwerpers": [
+  {
+   "naam": "C.P. (Kees) van Genk",
+   "rol": "architect",
+   "sterfjaar": 1914
+  }
+ ],
+ "bronnen": [
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "AHN",
+   "titel": "Actueel Hoogtebestand Nederland (DSM en DTM, 0,5 m)",
+   "maker": "Het Waterschapshuis / Rijkswaterstaat",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/rws/ahn/wcs/v1_0?service=WCS&request=GetCapabilities",
+   "onderdelen": "hoogtes, erf en begroeiing",
+   "opgehaald": "2026-12-26T16:04:42Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "LUCHT",
+   "titel": "Luchtfoto's 2026, 2025, 2024",
+   "maker": "Beeldmateriaal Nederland",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/deed.nl",
+   "naamsvermelding": "Beeldmateriaal.nl, via PDOK (uitsnede)",
+   "url": "https://www.beeldmateriaal.nl/",
+   "onderdelen": "plattegrond en daken",
+   "opgehaald": "2026-12-26T16:04:42Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "3DBAG",
+   "titel": "3DBAG, gebouwen lod 2.2",
+   "maker": "3D geoinformation research group (TU Delft) en 3DGI",
+   "licentie": "CC BY 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by/4.0/",
+   "naamsvermelding": "© 3DBAG by 3D geoinformation research group and 3DGI",
+   "url": "https://docs.3dbag.nl/en/copyright/",
+   "onderdelen": "buurpanden in de renders en het eerste blokmodel",
+   "opgehaald": "2026-12-26T16:04:42Z"
+  },
+  {
+   "soort": "meetgegevens",
+   "gebruik": [
+    "maten",
+    "gegevens"
+   ],
+   "id": "BAG",
+   "titel": "Basisregistratie Adressen en Gebouwen (via 3DBAG en PDOK Locatieserver)",
+   "maker": "Kadaster",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://service.pdok.nl/lv/bag/wfs/v2_0?service=WFS&request=GetCapabilities",
+   "onderdelen": "omtrek",
+   "opgehaald": "2026-12-26T16:04:42Z"
+  },
+  {
+   "id": "RM517145",
+   "soort": "register",
+   "titel": "Rijksmonumentenregister 517145, Stationsstraat 12 A, 4611 CC te Bergen op Zoom",
+   "maker": "Rijksdienst voor het Cultureel Erfgoed",
+   "licentie": "CC0",
+   "licentie_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.nl",
+   "url": "https://monumentenregister.cultureelerfgoed.nl/monumenten/517145",
+   "gebruik": [
+    "feiten"
+   ],
+   "opgehaald": "2026-12-26T16:25:30Z"
+  },
+  {
+   "soort": "foto",
+   "titel": "Overzicht voorgevels met hoektoren, hoekpand - Bergen op Zoom - 20346315 - RCE.jpg",
+   "maker": "Koning, J. de (Fotograaf)",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "1996",
+   "url": "https://commons.wikimedia.org/wiki/File:Overzicht_voorgevels_met_hoektoren,_hoekpand_-_Bergen_op_Zoom_-_20346315_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=957811044",
+   "sha1_origineel": "3ea72b5faafe0d4468a76267ee3906cc8d639ad3",
+   "bestand": "Overzicht_voorgevels_met_hoektoren_hoekpand_-_Bergen_op_Zoom_-_20346315_-_RCE.jp",
+   "sha256": "c699e339cbaa4af0b90261f33b5628853a563a9f598310b44fcd6c408717c8d2",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T16:25:31Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld",
+    "tonen"
+   ],
+   "id": "B01",
+   "onderdelen": "gevels, toren, spits en dak; uitsnede in de fotoslider op de website"
+  },
+  {
+   "soort": "foto",
+   "titel": "RM517145 Bergen op Zoom - Stationsstraat 12a.jpg",
+   "maker": "Michiel1972",
+   "licentie": "CC BY-SA 3.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "naamsvermelding": "",
+   "datum": "2010-11-14",
+   "url": "https://commons.wikimedia.org/wiki/File:RM517145_Bergen_op_Zoom_-_Stationsstraat_12a.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1241527963",
+   "sha1_origineel": "13604fa4277a7d5c4eb540a18e759334ba5ff36a",
+   "bestand": "RM517145_Bergen_op_Zoom_-_Stationsstraat_12a.jpg",
+   "sha256": "2c7bb064824119b8b1e661f8e471e7a8aa4bbdf8b1cdbb7e8613b8e9a5d62617",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T16:25:38Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B02",
+   "onderdelen": "gevels, toren, spits en dak"
+  },
+  {
+   "soort": "foto",
+   "titel": "RM517145 Bergen op Zoom - Stationsstraat 12a (foto 2).jpg",
+   "maker": "Michiel1972",
+   "licentie": "CC BY-SA 3.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "naamsvermelding": "",
+   "datum": "2010-11-14",
+   "url": "https://commons.wikimedia.org/wiki/File:RM517145_Bergen_op_Zoom_-_Stationsstraat_12a_(foto_2).jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1307871345",
+   "sha1_origineel": "f707286d3f52e8b961aff570e2d0fb6cfb9557d7",
+   "bestand": "RM517145_Bergen_op_Zoom_-_Stationsstraat_12a_foto_2_.jpg",
+   "sha256": "284be453b34b0af94af26c60565dd5fd0bc738f83509f9b4896c39a85efccf07",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T16:25:45Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B03",
+   "onderdelen": "gevels, toren, spits en dak"
+  },
+  {
+   "soort": "foto",
+   "titel": "Wassenaarstr. - Bergen op Zoom - 20033427 - RCE.jpg",
+   "maker": "Paul van Galen",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "Rijksdienst voor het Cultureel Erfgoed",
+   "datum": "1978-12",
+   "url": "https://commons.wikimedia.org/wiki/File:Wassenaarstr._-_Bergen_op_Zoom_-_20033427_-_RCE.jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=950876350",
+   "sha1_origineel": "87954e478fe1e0e8af4273da9f16b31f2526bdc3",
+   "bestand": "Wassenaarstr._-_Bergen_op_Zoom_-_20033427_-_RCE.jpg",
+   "sha256": "a5896a2dce11eaa2d3612f0efd90883d5e4ad9a0b0f38ee57b08097552e549f0",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T16:25:53Z",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "id": "B04",
+   "onderdelen": "gevels, toren, spits en dak"
+  },
+  {
+   "soort": "foto",
+   "titel": "Stationsstraat - Bergen op Zoom (2026).jpg",
+   "maker": "Sneeuwvlakte",
+   "licentie": "CC BY-SA 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "naamsvermelding": "",
+   "datum": "2026-04-04 11:33:12",
+   "url": "https://commons.wikimedia.org/wiki/File:Stationsstraat_-_Bergen_op_Zoom_(2026).jpg",
+   "versie": "https://commons.wikimedia.org/w/index.php?oldid=1301540040",
+   "sha1_origineel": "c1770cf130c67e232153f97d589d644e0848b8d1",
+   "bestand": "Stationsstraat_-_Bergen_op_Zoom_2026_.jpg",
+   "sha256": "2d1131641fb624213b6e25e012c554ab500eb5de87f0ffe82bd1bd6c850fd1bd",
+   "verkleind": true,
+   "opgehaald": "2026-12-26T16:26:02Z",
+   "gebruik": [
+    "voorbeeld"
+   ],
+   "id": "B05",
+   "onderdelen": "kleur van de bestrating"
+  }
+ ]
+}
