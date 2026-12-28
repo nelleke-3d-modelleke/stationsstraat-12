@@ -1,12 +1,12 @@
-# Stationsstraat 12-12a / Wassenaarstraat 2 – FreeCAD-model
+# Torentje van Van Genk, Bergen op Zoom – FreeCAD-model
 
 <a href="https://nelleke-3d-modelleke.github.io/stationsstraat-12/"><img src="https://raw.githubusercontent.com/nelleke-3d-modelleke/.github/main/profile/beeld/logo.png" align="right" width="130" alt="Nelleke 3D Modelleke"></a>
 
 **[Vlieg rond dit model in je browser](https://nelleke-3d-modelleke.github.io/stationsstraat-12/)**
 
-![stationsstraat-12](renders/geheel.png)
+![Torentje van Van Genk](renders/geheel.png)
 
-Dubbel woonhuis op de hoek van de Stationsstraat en de Wassenaarstraat in Bergen op Zoom. Architect C.P. van Genk bouwde het in 1884 als zijn eigen huis, in neorenaissance met chaletstijl: een achtkante hoektoren met naaldspits, bogen met geel en rood steenmozaïek en sluitstenen met koppen. Rijksmonument 517145. Van Genk ontwierp later ook de [Sint-Catharinakapel](https://nelleke-3d-modelleke.github.io/sint-catharinakapel/). Het model toont de buitenkant zoals op foto's uit 2010, zonder reclame. Het interieur zit er niet in.
+Dubbel woonhuis op de hoek van de Stationsstraat (12-12a) en de Wassenaarstraat (2) in Bergen op Zoom, bekend als het [torentje van Van Genk](https://willemvangenk.net/2019/11/18/grootouders/). Architect C.P. van Genk bouwde het in 1884 als zijn eigen huis, in neorenaissance met chaletstijl: een achtkante hoektoren met naaldspits, bogen met geel en rood steenmozaïek en sluitstenen met koppen. Rijksmonument 517145. Van Genk ontwierp later ook de [Sint-Catharinakapel](https://nelleke-3d-modelleke.github.io/sint-catharinakapel/). Het model toont de buitenkant zoals op foto's uit 2010, zonder reclame. Het interieur zit er niet in.
 
 - `model/Stationsstraat_12.FCStd` – mm, x = oost, y = noord, z = 0 = NAP +6,16 m (straat), oorsprong = midden van de omtrek.
 - `scripts/`: `bouw.sh`, `inkleuren.py`, `renders.sh`.
