@@ -191,6 +191,348 @@
    ],
    "id": "B05",
    "onderdelen": "kleur van de bestrating"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-01",
+   "titel": "Eigen foto: topgevel nr. 12",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/topgevel.jpg",
+   "sha256": "5a92dbd97e8daeb0c9a2976d981c63fd5de76d7bd02cb447b81e09a31dfa0c78"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-02",
+   "titel": "Eigen foto: toren, begane grond en verdieping",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/toren-onder.jpg",
+   "sha256": "85f49f5bd73bc180b9e5685192c2f9cd125c6c0b0c2a6793b29a875e9d53ffaf"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-03",
+   "titel": "Eigen foto: bovenkant van de toren",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/toren-kop.jpg",
+   "sha256": "1abd8f55b16c7e0d4ce5528d9b50bbe0228f60be2ca179b0c8d97ab8e1e4cf3a"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-04",
+   "titel": "Eigen foto: mozaïek bij de voordeur",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/mozaiek-deur.jpg",
+   "sha256": "cfb985b4a8483cd8be743dae9725c78896ea89d5bc0c3718bc9d774a8283d507"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-05",
+   "titel": "Eigen foto: mozaïek boven de pui",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/mozaiek-pui.jpg",
+   "sha256": "35e00acbe0c250fc7fed3872cd8b167e0c53ab89ad047645702ee7bf48f5338e"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-06",
+   "titel": "Eigen foto: voordeur Wassenaarstraat",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/voordeur.jpg",
+   "sha256": "bb57a4384aa590b5e9759870f3e1fbe03a07f44ba4b8bc54359a55aefd1cb453"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-07",
+   "titel": "Eigen foto: gevelsteen met tekengerei",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/gevelsteen.jpg",
+   "sha256": "d382e12cf5fa34d1efa6b71e39ba2c3a766dd638e6cd9edbe8dc13a1f5903068"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-08",
+   "titel": "Eigen foto: overzicht van de hoek",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/overzicht.jpg",
+   "sha256": "6bfe27cc84aa0f37dffafaf465aa7600d40b91baa9d6dee71ae755029b86f96b"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-09",
+   "titel": "Eigen foto: voordeur, stoep en hek",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/stoep.jpg",
+   "sha256": "57eba895f8617c0b55f4ed0aee66d2424091115f9ac1e5e7d6aafb695f234d25"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-10",
+   "titel": "Eigen foto: spits met dakkapellen",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/spits.jpg",
+   "sha256": "32a19f20ac78e68e99679f69d222a412b8f3f68a19cc3d9fb8f3f6f46cad360e"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-11",
+   "titel": "Eigen foto: torenkamer vanaf de Wassenaarstraat",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/torenkamer.jpg",
+   "sha256": "5dac7d232250f5c6096fb6e88765ed7596fca38e67e68b53c923cd330c3e5cde"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-12",
+   "titel": "Eigen foto: voorgevel nr. 12a",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/12a.jpg",
+   "sha256": "7104e1acad70b21c8b4db143f62a29492d487ba40cdd16828cc8634776d2f473"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-13",
+   "titel": "Eigen foto: Wassenaarstraat met aanbouw",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/wassenaarstraat.jpg",
+   "sha256": "9c66a51fa933a5cdab43bc89e6654007dfec53307a9aa26c4d9f973725b2bb0d"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-14",
+   "titel": "Eigen foto: bogen en koppen aan de Wassenaarstraat",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/toren-zuid.jpg",
+   "sha256": "8bd26b90e546d9105b1b24fa4141861473df9447031b4aa9ea80cf0c342c7cb4"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-15",
+   "titel": "Eigen foto: gevelsteen ANNO 1884",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/anno.jpg",
+   "sha256": "c56a949ed51c42c881eee1130ccce6e7629295ef6f1fa3595dd422495d588e51"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-16",
+   "titel": "Eigen foto: zolderraam topgevel",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/zolderraam.jpg",
+   "sha256": "fea526c94cd3eae3782f553a9d46ed12ad0dc077dd58af6439b86878ae52057e"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-17",
+   "titel": "Eigen foto: torenkamer vanaf de Stationsstraat",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/torenkamer-noord.jpg",
+   "sha256": "d4ab81ffea2fbf0727cb960b8f13982ab6c4cd17427befee91e729503e8b9ef5"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-18",
+   "titel": "Eigen foto: hoek vanaf het noordwesten",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/hoek-noord.jpg",
+   "sha256": "5bb4ef49ccddf87360a9bce110ba47700e05459773672f8205eb48b5410196e2"
+  },
+  {
+   "soort": "foto",
+   "id": "EIGEN-19",
+   "titel": "Eigen foto: gevels Stationsstraat",
+   "maker": "nelleke-3d-modelleke",
+   "licentie": "CC BY-NC 4.0",
+   "licentie_url": "https://creativecommons.org/licenses/by-nc/4.0/deed.nl",
+   "url": "https://github.com/nelleke-3d-modelleke/stationsstraat-12",
+   "datum": "2027-01",
+   "opgehaald": "2027-01-01",
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "details en kleuren",
+   "bestand": "eigen/stationsstraat.jpg",
+   "sha256": "990da8c939f1ac7545186f642b3772140948308266ceb23d83885713ce9cf7a0"
   }
  ]
 }

@@ -11,11 +11,11 @@ def buiten(G,a,u,w,n):
         if k.is_empty: continue
         t=[(np.array(c)-a[:2])@u[:2] for c in k.coords]; s.append(shapely.box(min(t),y0,max(t),y1))
     return G.intersection(shapely.union_all(s)) if s else Polygon()
-OM_=Polygon(PLEK['omtrek']).buffer(0); B=json.load(open(R+'/lokaal/buurt_3dbag.json')); D=[];K=[];I=[]
+OM_=Polygon(PLEK['omtrek']).buffer(0); B=json.load(open(R+'/lokaal/buurt_3dbag.json')); D=[];K=[];I=[];WEG=[]
 for n,o in enumerate(B):
     v=np.array(o['v']); x,y=lok(v[:,0],v[:,1]); P=np.c_[x,y,v[:,2]-N]
-    eigen=any(i in o['id'] for i in PLEK['panden'])
-    if eigen and not PLEK.get('deel'): print('eigen pand weg',o['id']); continue
+    eigen=any(i in o['id'] for i in PLEK['panden']+['0748100000002133'])      # het tweede: de lage aanbouw, die in het model zit
+    if eigen and not PLEK.get('deel'): WEG.append(shapely.MultiPoint(P[:,:2]).convex_hull.buffer(.4)); print('eigen pand weg',o['id']); continue
     b=o['b']; shells=b if isinstance(b[0][0][0],list) else [b]; vals=o['sem']['values']; vals=vals if isinstance(vals[0],list) else [vals]; sf=[q['type'] for q in o['sem']['surfaces']]
     for sh,va in zip(shells,vals):
         for f,si in zip(sh,va):
@@ -38,7 +38,7 @@ for id_,zm in PLEK.get('hoogst',{}).items():                          # aanbouw 
 np.savez_compressed(R+'/lokaal/buurt.npz',t=D,k=np.array(K,np.uint8),i=np.array(I,np.uint16)); print(len(D),'driehoeken buurpanden')
 # bomen: hoogste punten in de laserhoogte boven maaiveld, buiten de panden
 from scipy import ndimage
-dak=shapely.union_all([shapely.Polygon(t[:,:2]).buffer(.4) for t in D[K!=0]]); g=np.arange(-r_,r_,.5); X,Y=np.meshgrid(g,g); g0=float(np.nanmedian(HT(X,Y))); m=np.nan_to_num(HT(X,Y),nan=g0); h_=np.nan_to_num(H(X,Y),nan=g0)-m; shapely.prepare(dak); h_[shapely.contains_xy(dak,X,Y)|shapely.contains_xy(om.buffer(1.),X,Y)]=0
+dak=shapely.union_all([shapely.Polygon(t[:,:2]).buffer(.4) for t in D[K!=0]]+WEG); g=np.arange(-r_,r_,.5); X,Y=np.meshgrid(g,g); g0=float(np.nanmedian(HT(X,Y))); m=np.nan_to_num(HT(X,Y),nan=g0); h_=np.nan_to_num(H(X,Y),nan=g0)-m; shapely.prepare(dak); h_[shapely.contains_xy(dak,X,Y)|shapely.contains_xy(om.buffer(1.),X,Y)]=0
 h_=ndimage.median_filter(h_,5); q=(h_==ndimage.maximum_filter(h_,15))&(h_>3.5); uit=[]
 for x,y,z,mm in sorted(zip(X[q],Y[q],h_[q],m[q]-N),key=lambda b:-b[2]):
     if all(np.hypot(x-a[0],y-a[1])>.28*(z+a[2])*.8+1. for a in uit): uit.append((x,y,z,mm))
