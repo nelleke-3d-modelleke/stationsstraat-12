@@ -21,7 +21,7 @@ def bekleed(as_,P,rijen,groep):
         if t_ is not None and P.intersection(t_).area>5e4: P=P.difference(t_.buffer(1))
     if P.is_empty or P.area<2e4: return
     if groep!='x': VLK.append((as_,P))
-    O_,U,V_,N=[np.array(tuple(a),float) for a in as_]; x0,y0,x1,y1=P.bounds; shapely.prepare(P); per={}
+    O_,U,V_,N=[np.array(tuple(a),float) for a in as_]; x0,y0,x1,y1=P.bounds; rng=np.random.default_rng(int(abs(O_@[1.,7.,13.])+abs(x0)*3+abs(y0)*5+abs(U@[11.,17.,3.])*100)); shapely.prepare(P); per={}
     for a,b,s in rijen:
         if b<=y0 or a>=y1: continue
         lo,hi,vg,d=STEEN[s]; n=int((x1-x0)/lo)+4; L=rng.uniform(lo,hi,n) if hi>lo else np.full(n,lo+vg*1.0); e=(x0-rng.uniform(0,hi) if s not in FASE else FASE[s]+(math.floor((x0-FASE[s])/(lo+vg))-1)*(lo+vg))+np.concatenate([[0],np.cumsum(L)])

@@ -3,9 +3,9 @@ Aankleding die NIET in het FreeCAD-model zit: buurpanden (3DBAG), bomen (laserho
 import argparse,json,math,os,bpy,numpy as np
 from mathutils import Vector, Matrix
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CAM={'foto1996':((20.62,30.66,1.84),(9.08,14.37,.70),65.15),'geheel':((21.0,24.0,1.7),(3.6,3.4,9.3),54),'straat':((-9.0,23.5,1.7),(2.0,4.2,8.6),56),'wassenaarstraat':((24.5,2.6,1.7),(5.2,2.6,9.6),62),'toren':((16.5,17.8,1.7),(6.0,5.0,12.4),46),'spits':((14.5,16.0,14.2),(6.0,4.8,15.6),50),'mozaiek':((12.2,12.2,6.6),(6.6,5.9,7.0),46),'voordeur':((11.6,3.6,1.9),(7.3,2.7,2.0),40),'topgevel':((-2.0,14.5,3.0),(-2.0,7.0,9.9),42),'koppen':((10.2,10.6,2.2),(7.55,7.0,4.35),34),'gevelsteen':((4.6,11.2,2.6),(4.9,6.5,4.0),26),'pui':((3.2,15.5,1.7),(1.2,7.0,3.3),62),'lucht':((23.5,24.5,20.0),(2.2,1.6,9.3),50),'lucht_dak':((16.5,-20.5,24.0),(2.2,1.0,9.6),50),'foto_b':((22.95,6.83,3.19),(4.2,3.63,9.38),70.8),'foto_c':((21.54,32.22,2.0),(11.31,15.76,6.94),39.4)}   # (standpunt), (kijkpunt), hoek; de site leest dit ook
+CAM={'ansicht1910':((37.41,57.64,2.16),(23.99,42.99,4.49),26.61),'rond1910':((13.0,31.0,1.7),(1.8,4.6,8.6),54),'balkon1910':((-0.47,20.50,1.7),(1.83,7.11,3.5),50),'foto1996':((20.62,30.66,1.84),(9.08,14.37,.70),65.15),'geheel':((21.0,24.0,1.7),(3.6,3.4,9.3),54),'straat':((-9.0,23.5,1.7),(2.0,4.2,8.6),56),'wassenaarstraat':((24.5,2.6,1.7),(5.2,2.6,9.6),62),'toren':((16.5,17.8,1.7),(6.0,5.0,12.4),46),'spits':((14.5,16.0,14.2),(6.0,4.8,15.6),50),'mozaiek':((12.2,12.2,6.6),(6.6,5.9,7.0),46),'voordeur':((11.6,3.6,1.9),(7.3,2.7,2.0),40),'topgevel':((-2.0,14.5,3.0),(-2.0,7.0,9.9),42),'koppen':((10.2,10.6,2.2),(7.55,7.0,4.35),34),'gevelsteen':((4.6,11.2,2.6),(4.9,6.5,4.0),26),'pui':((3.2,15.5,1.7),(1.2,7.0,3.3),62),'lucht':((23.5,24.5,20.0),(2.2,1.6,9.3),50),'lucht_dak':((16.5,-20.5,24.0),(2.2,1.0,9.6),50),'foto_b':((22.95,6.83,3.19),(4.2,3.63,9.38),70.8),'foto_c':((21.54,32.22,2.0),(11.31,15.76,6.94),39.4)}   # (standpunt), (kijkpunt), hoek; de site leest dit ook
 P=lambda t:tuple(map(float,t.split(',')))
-a=argparse.ArgumentParser(); a.add_argument('--camera',default='geheel',choices=CAM); a.add_argument('--pos',type=P); a.add_argument('--doel',type=P); a.add_argument('--hoek',type=float); a.add_argument('--schuif',type=float,default=0.);  a.add_argument('--rol',type=float,default=0.); a.add_argument('--samples',type=int,default=48); a.add_argument('--formaat',default='1400x1000'); a.add_argument('--zon',type=P,default=(215,40)); a.add_argument('--licht',type=float,default=-.12); a.add_argument('--kaal',action='store_true'); a.add_argument('--uit'); A=a.parse_args()
+a=argparse.ArgumentParser(); a.add_argument('--camera',default='geheel',choices=CAM); a.add_argument('--pos',type=P); a.add_argument('--doel',type=P); a.add_argument('--hoek',type=float); a.add_argument('--schuif',type=float,default=0.);  a.add_argument('--toen',action='store_true',help='toestand rond 1910'); a.add_argument('--rol',type=float,default=0.); a.add_argument('--samples',type=int,default=48); a.add_argument('--formaat',default='1400x1000'); a.add_argument('--zon',type=P,default=(215,40)); a.add_argument('--licht',type=float,default=-.12); a.add_argument('--kaal',action='store_true'); a.add_argument('--uit'); A=a.parse_args()
 FOTO={'foto1996':dict(schuif=.2556,rol=.20,vol=(2440,3060),uit=(100,400,2440,2460))}.get(A.camera) if A.pos is None else None      # camera van de fotograaf (passen.py): verschoven lens, scheefstand, uitsnede in pixels van de foto
 if FOTO: A.schuif,A.rol=FOTO['schuif'],FOTO['rol']
 pos,doel,hoek=CAM[A.camera]; pos=A.pos or pos; doel=A.doel or doel; hoek=A.hoek or hoek; rng=np.random.default_rng(7)
@@ -90,7 +90,8 @@ def obj(naam,v,f,k,mats=None,attr=None):
     return me
 GAZON=(25.0,1300,.045,.15,.0032); MIDDEN=(0.,0.)      # straal, sprieten per tegel, laagste en hoogste spriet, halve breedte (m)
 Z=np.load(R+'/renders/scene.npz'); GLAD=('Erf','rond','glad')      # onderdelen met zo'n woord in de naam worden vloeiend getekend
-for i,(naam,k) in enumerate(json.loads(str(Z['meta']))):
+for i,(naam,k,g) in enumerate(json.loads(str(Z['meta']))):
+    if g[0]==('B' if A.toen else 'C'): continue
     v,f=Z['v%d'%i]/1000,Z['f%d'%i]
     if not len(f): continue
     if k[-1].isdigit() or any(w in naam for w in GLAD): u,inv=np.unique(np.round(v,4),axis=0,return_inverse=True); f=inv.reshape(-1)[f]; v=u      # losse stenen als eilandjes
@@ -137,7 +138,8 @@ if not A.kaal:
     def erbij(v,f,g):
         global n_
         f=np.asarray(f); f=np.concatenate([f[:,[0,1,2]],f[:,[0,2,3]]]) if f.shape[1]==4 else f; VV.append(np.asarray(v,float)); FF.append(f+n_); GR.append(np.full(len(f),g)); n_+=len(v)
-    for i,(naam,k) in enumerate(json.loads(str(Z['meta']))):
+    for i,(naam,k,g) in enumerate(json.loads(str(Z['meta']))):
+        if g[0]==('B' if A.toen else 'C'): continue
         if naam.startswith(('Begroeiing','Haag','Hek','Bloem','Vlag','Straal')) or len(Z['m%d'%i])>60 or not len(Z['f%d'%i]): continue
         for m in Z['m%d'%i]: erbij(Z['v%d'%i]/1000@m[:3,:3].T+m[:3,3]/1000,Z['f%d'%i],k=='gras')
     for o_ in [o_ for o_ in bpy.data.objects if o_.name.split('.')[0] in('ver','weg') or o_.name.startswith('buurt')]:

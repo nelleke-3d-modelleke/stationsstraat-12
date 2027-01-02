@@ -533,6 +533,66 @@
    "onderdelen": "details en kleuren",
    "bestand": "eigen/stationsstraat.jpg",
    "sha256": "990da8c939f1ac7545186f642b3772140948308266ceb23d83885713ce9cf7a0"
+  },
+  {
+   "soort": "foto",
+   "titel": "Ansichtkaart Stationsstraat met fontein (SSTF048), West-Brabants Archief",
+   "maker": "onbekend",
+   "licentie": "onbekend, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "ca. 1910",
+   "url": "https://westbrabantsarchief.nl/collectie/beeldbank/detail/7c679080-0b3b-41f9-a7b2-1c3610401d8e",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "toestand rond 1910: gevels, balkon, dak en schoorstenen",
+   "toestemming": null,
+   "opgehaald": "2027-01-01T23:14:07Z",
+   "id": "B06"
+  },
+  {
+   "soort": "foto",
+   "titel": "Ansichtkaart Stationsstraat (SSTF049), West-Brabants Archief",
+   "maker": "onbekend",
+   "licentie": "onbekend, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "ca. 1910",
+   "url": "https://westbrabantsarchief.nl/collectie/beeldbank/detail/2f5e9e74-09de-4afd-8e53-c234a3b63bbc",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "toestand rond 1910: begane grond en voordeur",
+   "toestemming": null,
+   "opgehaald": "2027-01-01T23:14:07Z",
+   "id": "B07"
+  },
+  {
+   "soort": "foto",
+   "titel": "Hoek Stationsstraat en Wassenaarstraat (BOZ102000623), West-Brabants Archief",
+   "maker": "onbekend",
+   "licentie": "onbekend, alleen geraadpleegd",
+   "licentie_url": null,
+   "datum": "jaren dertig (geschat)",
+   "url": "https://westbrabantsarchief.nl/collectie/beeldbank/detail/facb8ac9-7e8f-4985-b80e-1035fff6020d",
+   "herkomst": null,
+   "bestand": null,
+   "sha256": null,
+   "gebruik": [
+    "maten",
+    "voorbeeld"
+   ],
+   "onderdelen": "toestand rond 1910: leien, windvaan, zijkant van het balkon, kelderlichten",
+   "toestemming": null,
+   "opgehaald": "2027-01-01T23:14:08Z",
+   "id": "B08"
   }
  ]
 }

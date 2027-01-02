@@ -16,6 +16,10 @@ for _o in _d.Objects:
 for _o in _d.Objects:
     if _o.isDerivedFrom('App::Link'): _o.ViewObject.Visibility=True
     elif _o.Name.startswith('Groep_0'): _o.ViewObject.Visibility=False      # bibliotheek
+for _g in _d.Objects:                                                     # stand 'C Rond 1910' staat uit; zet hem aan met de spatiebalk en zet dan 'B Nu' uit
+    if _g.Name.startswith('Groep_') and hasattr(_g,'Group'): _g.ViewObject.Visibility=not _g.Name.startswith(('Groep_0','Groep_C'))
+    if _g.Name.startswith('Groep_C'):
+        for _o in _g.Group: _o.ViewObject.Visibility=False
 print('kleur %.0fs'%(time.time()-_t))
 _v=Gui.getDocument(_d.Name).ActiveView; _v.setCameraType('Perspective'); _v.viewIsometric(); _v.fitAll(); print('beeld %.0fs'%(time.time()-_t))
 _d.save(); Gui.getDocument(_d.Name).Modified=False; print('opgeslagen %.0fs'%(time.time()-_t))
